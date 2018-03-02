@@ -1,6 +1,10 @@
-https://www.ncbi.nlm.nih.gov/gds
+Идем сюда: https://www.ncbi.nlm.nih.gov/gds
 
-Genome binding/occupancy profiling by high throughput sequencing[Type] AND Homo sapiens[Organism]
+* Для Chip-seq search term:
+  Genome binding/occupancy profiling by high throughput sequencing[DataSet Type] AND Homo sapiens[Organism]
+
+* Для Rna-seq search term:
+  Expression profiling by high throughput sequencing"[DataSet Type] AND Homo sapiens[Organism]
 
 Потом находишь кнопку Send to, и сохраняешь текстовый файл. 
 
